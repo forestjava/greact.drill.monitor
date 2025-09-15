@@ -1,0 +1,194 @@
+@import "tailwindcss";
+
+/* LIGHT MODE */
+:root {
+  --button-outline: rgba(0,0,0, .10);
+  --badge-outline: rgba(0,0,0, .05);
+
+  /* Automatic computation of border around primary / danger buttons */
+  --opaque-button-border-intensity: -8; /* In terms of percentages */
+
+  /* Backgrounds applied on top of other backgrounds when hovered/active */
+  --elevate-1: rgba(0,0,0, .03);
+  --elevate-2: rgba(0,0,0, .08);
+
+  --background: 0 0% 100%;
+  --foreground: 210 5% 12%;
+  --border: 210 5% 88%;
+  --input: 210 5% 88%;
+  --ring: 217 91% 60%;
+
+  --card: 0 0% 98%;
+  --card-foreground: 210 5% 12%;
+  --card-border: 210 5% 92%;
+
+  --popover: 0 0% 97%;
+  --popover-foreground: 210 5% 12%;
+  --popover-border: 210 5% 88%;
+
+  --primary: 217 91% 60%;
+  --primary-foreground: 210 5% 98%;
+  --primary-border: hsl(from hsl(var(--primary)) h s calc(l + var(--opaque-button-border-intensity)) / alpha);
+
+  --secondary: 0 0% 95%;
+  --secondary-foreground: 210 5% 20%;
+  --secondary-border: hsl(from hsl(var(--secondary)) h s calc(l + var(--opaque-button-border-intensity)) / alpha);
+
+  --muted: 0 0% 95%;
+  --muted-foreground: 210 5% 45%;
+  --muted-border: hsl(var(--muted));
+  --muted-border: hsl(from hsl(var(--muted)) h s calc(l + var(--opaque-button-border-intensity)) / alpha);
+
+  --accent: 0 0% 92%;
+  --accent-foreground: 210 5% 20%;
+  --accent-border: hsl(from hsl(var(--accent)) h s calc(l + var(--opaque-button-border-intensity)) / alpha);
+
+  --destructive: 0 84% 60%;
+  --destructive-foreground: 210 5% 98%;
+  --destructive-border: hsl(from hsl(var(--destructive)) h s calc(l + var(--opaque-button-border-intensity)) / alpha);
+
+  --chart-1: 142 76% 50%;
+  --chart-2: 0 84% 60%;
+  --chart-3: 38 92% 60%;
+  --chart-4: 217 91% 60%;
+  --chart-5: 280 100% 70%;
+
+  --font-sans: "Inter", "Segoe UI", "Roboto", "Oxygen", "Ubuntu", "Cantarell", "Fira Sans", "Droid Sans", "Helvetica Neue", sans-serif;
+  --font-serif: "Georgia", "Times New Roman", serif;
+  --font-mono: "JetBrains Mono", "Fira Code", "Consolas", "Monaco", monospace;
+
+  --shadow-xs: 0px 1px 0px 0px hsl(210 5% 2% / 0.20);
+  --shadow-sm: 0px 1px 0px 0px hsl(210 5% 2% / 0.30);
+  --shadow-md: 0px 1px 0px 0px hsl(210 5% 2% / 0.40);
+  --shadow-lg: 0px 1px 0px 0px hsl(210 5% 2% / 0.45);
+  --shadow-xl: 0px 2px 0px 0px hsl(210 5% 2% / 0.50), 0px 8px 10px -1px hsl(210 5% 2% / 0.55);
+  --shadow-2xl: 0px 2px 0px 0px hsl(210 5% 2% / 0.60);
+}
+
+/* DARK MODE */
+.dark {
+  --button-outline: rgba(255,255,255, .10);
+  --badge-outline: rgba(255,255,255, .05);
+
+  --background: 210 12% 6%;
+  --foreground: 210 5% 95%;
+  --border: 210 12% 18%;
+  --input: 210 12% 18%;
+  --ring: 217 91% 60%;
+
+  --card: 210 12% 12%;
+  --card-foreground: 210 5% 95%;
+  --card-border: 210 12% 18%;
+
+  --popover: 210 12% 8%;
+  --popover-foreground: 210 5% 95%;
+  --popover-border: 210 12% 18%;
+
+  --primary: 217 91% 60%;
+  --primary-foreground: 210 5% 98%;
+  --primary-border: hsl(from hsl(var(--primary)) h s calc(l + var(--opaque-button-border-intensity)) / alpha);
+
+  --secondary: 210 12% 15%;
+  --secondary-foreground: 210 5% 80%;
+  --secondary-border: hsl(from hsl(var(--secondary)) h s calc(l + var(--opaque-button-border-intensity)) / alpha);
+
+  --muted: 210 12% 12%;
+  --muted-foreground: 210 5% 65%;
+  --muted-border: hsl(var(--muted));
+  --muted-border: hsl(from hsl(var(--muted)) h s calc(l + var(--opaque-button-border-intensity)) / alpha);
+
+  --accent: 210 12% 15%;
+  --accent-foreground: 210 5% 80%;
+  --accent-border: hsl(from hsl(var(--accent)) h s calc(l + var(--opaque-button-border-intensity)) / alpha);
+
+  --destructive: 0 84% 60%;
+  --destructive-foreground: 210 5% 98%;
+  --destructive-border: hsl(from hsl(var(--destructive)) h s calc(l + var(--opaque-button-border-intensity)) / alpha);
+
+  --chart-1: 142 76% 50%;
+  --chart-2: 0 84% 60%;
+  --chart-3: 38 92% 60%;
+  --chart-4: 217 91% 60%;
+  --chart-5: 280 100% 70%;
+
+  --shadow-xs: 0px 1px 0px 0px hsl(210 5% 2% / 0.40);
+  --shadow-sm: 0px 1px 0px 0px hsl(210 5% 2% / 0.50);
+  --shadow-md: 0px 1px 0px 0px hsl(210 5% 2% / 0.60);
+  --shadow-lg: 0px 1px 0px 0px hsl(210 5% 2% / 0.70);
+  --shadow-xl: 0px 2px 0px 0px hsl(210 5% 2% / 0.80), 0px 8px 10px -1px hsl(210 5% 2% / 0.85);
+  --shadow-2xl: 0px 2px 0px 0px hsl(210 5% 2% / 0.90);
+}
+
+@layer base {
+  * {
+    @apply border-[hsl(var(--border))];
+  }
+
+  body {
+    @apply antialiased bg-[hsl(var(--background))] text-[hsl(var(--foreground))];
+    font-family: var(--font-sans);
+  }
+}
+
+/* Terminal specific styles */
+.text-terminal-success {
+  color: hsl(var(--chart-1));
+}
+
+.text-terminal-error {
+  color: hsl(var(--chart-2));
+}
+
+.text-terminal-warning {
+  color: hsl(var(--chart-3));
+}
+
+.text-terminal-info {
+  color: hsl(var(--chart-4));
+}
+
+.fill-terminal-success {
+  fill: hsl(var(--chart-1));
+}
+
+.fill-terminal-error {
+  fill: hsl(var(--chart-2));
+}
+
+.fill-terminal-warning {
+  fill: hsl(var(--chart-3));
+}
+
+.fill-terminal-info {
+  fill: hsl(var(--chart-4));
+}
+
+/* Hover effects */
+.hover-elevate {
+  transition: all 0.2s ease;
+}
+
+.hover-elevate:hover {
+  background-color: hsl(var(--elevate-1));
+  transform: translateY(-1px);
+  box-shadow: var(--shadow-sm);
+}
+
+/* Custom scrollbar for dark theme */
+.dark ::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+.dark ::-webkit-scrollbar-track {
+  background: hsl(var(--muted));
+}
+
+.dark ::-webkit-scrollbar-thumb {
+  background: hsl(var(--muted-foreground) / 0.3);
+  border-radius: 4px;
+}
+
+.dark ::-webkit-scrollbar-thumb:hover {
+  background: hsl(var(--muted-foreground) / 0.5);
+}
